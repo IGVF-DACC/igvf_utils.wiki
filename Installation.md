@@ -10,59 +10,17 @@ Python 3.3 or greater with the following packages installed:
 
 ## Installation
 
-### pip3
+We recommend creating a virtual environment, using whichever method you prefer (venv, conda, etc.) specific to igvf_utils. Once this environment is activated, clone this repository to a director of your choice, and use pip to install:
 
-#### Central installation
 ```
-pip3 install igvf-utils
-```
-#### User installation
-```
-pip3 install --user igvf-utils
-```
-The latter way is useful if you are worried about overwriting any scripts that other packages already installed in your Python installation - You knew that pip would do this, without warning you, right?
-
-#### virtualenv with pip3 
-Make sure to have the [[virtualenv|https://virtualenv.pypa.io/en/stable/userguide/]] Python package already installed, and then
-run the following commands (where *eu* is the name of the output directory to contain the virtual environment):
-```
-virtualenv eu
-source eu/bin/activate
-pip3 install igvf-utils
-```
-This is the most secure of the outlined methods for isolating your Python environment for use with this package (and any given package for that matter).
-
-#### Upgrade
-```
-pip3 install -U igvf-utils
+pip install .
 ```
 
-#### Installing the master branch
+Another option to install the master branch is:
+
 ```
 pip3 install https://github.com/IGVF-DACC/igvf_utils/archive/master.zip
 ```
-
-### Manual Install
-1. Create a folder called encode_utils in a location where you will store releases of this tool.
-2. Download the latest release (or clone master) into this new folder, and unpack the tarball or zip file. For example, if the release is tagged as 1.0.0, you should now have the folder path `/prefix-path/igvf_utils-1.0.0`, where `prefix-path` is folder path you chose to contain the release. 
-
-#### Setup
-You'll need to update your PATH and PYTHONPATH environment variables. First, create the following variable to make the following steps easier: 
-```
-EU_RELEASE=/prefix-path/encode_utils-1.0.0
-
-```
-
-1. Update your PYTHONPATH environment variable as follows:
-   ```
-   export PYTHONPATH=${EU_RELEASE}:${PYTHONPATH}
-   ```
-2. Update your PATH environment variable as follows:
-   ```
-   export PATH=${EU_RELEASE}/igvf_utils/MetaDataRegistration:${PATH}
-   export PATH=${EU_RELEASE}/igvf_utils/scripts:${PATH}
-   ```
-If you use environment modules on your system, you could wrap these commands in such a module. 
 
 ## Configuration
 See the [[configuration|configuration]] wiki page. 
