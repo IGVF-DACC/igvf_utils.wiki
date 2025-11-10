@@ -13,7 +13,7 @@ Python 3.3 or greater with the following packages installed:
 We recommend creating a virtual environment, using whichever method you prefer (venv, conda, etc.) specific to igvf_utils. Once this environment is activated, clone this repository to a directory of your choice:
 
 ```
-git clone git@github.com:IGVF-DACC/igvf_utils.git
+git clone https://github.com/IGVF-DACC/igvf_utils.git
 ```
 
 Then use pip to install:
